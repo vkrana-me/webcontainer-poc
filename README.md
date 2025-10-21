@@ -1,6 +1,6 @@
 # React Learn Platform
 
-An interactive learning platform for React, inspired by [learn.nuxt.com](https://learn.nuxt.com), powered by WebContainers for in-browser code execution.
+An interactive learning platform for React, powered by WebContainers for in-browser code execution.
 
 ## Features
 
@@ -89,21 +89,3 @@ The platform uses WebContainers to run Node.js applications directly in the brow
 3. Create corresponding templates in `src/content/templates/`
 4. Add the tutorial to the tutorials array in `App.tsx`
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## License
-
-MIT License - see LICENSE file for details
-
-## Inspiration
-
-This project is heavily inspired by:
-- [learn.nuxt.com](https://learn.nuxt.com) - Nuxt.js interactive tutorial
-- [learn.svelte.dev](https://learn.svelte.dev) - Svelte interactive tutorial
-- [WebContainers](https://webcontainers.io/) - Browser-based development environments
